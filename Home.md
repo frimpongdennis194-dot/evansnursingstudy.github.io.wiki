@@ -1,1 +1,2 @@
 Welcome to the evansnursingstudy.github.io 
+A comprehensive platform for nursing students to access study materials, conduct research, and master evidence-based practice through interactive case studies and resources.
